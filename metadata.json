@@ -1,0 +1,11 @@
+{
+  "name": "hibernate-button",
+  "description": "Run script to hibernate computer",
+  "uuid": "hibernate-button",
+  "shell-version": [
+    "3.38",
+    "40",
+    "41"
+  ]
+}
+
